@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ejerce tus derechos como titular de datos personales | Adaptaria Legal</title>
+  <meta name="description" content="Página para ejercer derechos como titular de datos personales ante Adaptaria Legal." />
+  <meta name="theme-color" content="#1E2F4D" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="screen-page rights-page">
+<header class="site-header rights-minimal-header">
+  <div class="container nav-wrap rights-nav-wrap">
+    <a class="brand" href="index.html" aria-label="Adaptaria Legal">
+      <img class="brand-logo" src="assets/adaptaria-logo.png" alt="Adaptaria Legal" />
+    </a>
+  </div>
+</header>
+<main class="page-wrap">
+  <section class="screen-panel page-hero rights-screen rights-screen-intro">
+    <div class="container rights-intro-grid reveal">
+      <div class="rights-copy">
+        <div class="rights-eyebrow-path"><a href="index.html">Inicio</a> / <span>Ejerce tus derechos como titular de datos personales</span></div>
+        <h1><span>Ejerce tus derechos como titular</span><span>de datos personales</span></h1>
+        <p class="lede">Esta página permite canalizar solicitudes relacionadas con los derechos que la ley reconoce a las personas respecto del tratamiento de sus datos personales.</p>
+      </div>
+      <div class="card rights-intro-card rights-deadlines-card">
+        <h2>Plazos</h2>
+        <div class="deadline-items deadline-items-horizontal">
+          <div>
+            <strong>Respuesta general</strong>
+            <p>La solicitud debe ser respondida, por regla general, dentro de 30 días corridos desde su ingreso. Ese plazo puede prorrogarse una vez, hasta por otros 30 días corridos.</p>
+          </div>
+          <div>
+            <strong>Bloqueo temporal</strong>
+            <p>Si se solicita bloqueo temporal asociado a una rectificación, supresión u oposición, el responsable debe responder dentro de 2 días hábiles.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen-panel section section-alt rights-screen rights-screen-types">
+    <div class="container reveal">
+      <span class="eyebrow">Tipos de solicitudes</span>
+      <h2>Derechos que puede ejercer mediante este canal</h2>
+      <div class="rights-grid-six">
+        <article class="card rights-type-card"><h3>Acceso</h3><p>Solicitar información sobre los datos personales tratados y las principales condiciones de ese tratamiento.</p></article>
+        <article class="card rights-type-card"><h3>Rectificación</h3><p>Solicitar la corrección o actualización de datos personales inexactos, desactualizados o incompletos.</p></article>
+        <article class="card rights-type-card"><h3>Supresión o cancelación</h3><p>Solicitar la eliminación o cancelación de datos cuando proceda conforme al marco legal aplicable.</p></article>
+        <article class="card rights-type-card"><h3>Oposición</h3><p>Solicitar que se deje de tratar un dato personal en los casos en que la ley permita formular oposición.</p></article>
+        <article class="card rights-type-card"><h3>Portabilidad</h3><p>Solicitar la entrega o transferencia de los datos cuando este derecho resulte aplicable.</p></article>
+        <article class="card rights-type-card"><h3>Bloqueo</h3><p>Solicitar la suspensión temporal del tratamiento mientras se revisa una impugnación, antecedente o controversia.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen-panel section rights-screen rights-screen-form">
+    <div class="container rights-form-layout reveal">
+      <div class="card-soft rights-form-copy">
+        <h2>Formulario de solicitud</h2>
+        <p>Complete este formulario con la mayor precisión posible. Mientras el canal específico se termina de implementar de forma definitiva, este formulario opera como mecanismo inicial de recepción y orden de solicitudes.</p>
+        <p class="note-inline">Correo específico de derechos: pendiente de implementar.</p>
+      </div>
+      <form class="card rights-request-form" data-form-type="contacto" action="https://formsubmit.co/adaptarialegal@gmail.com" method="POST">
+        <div class="form-grid">
+          <label class="full">Nombre completo
+            <input type="text" name="Nombre" required>
+          </label>
+          <label>Correo electrónico
+            <input type="email" name="Correo" required>
+          </label>
+          <label>Medio de contacto alternativo
+            <input type="text" name="Contacto alternativo">
+          </label>
+          <label class="full">Derecho que desea ejercer
+            <select name="Derecho" required>
+              <option value="">Seleccione una opción</option>
+              <option>Acceso</option>
+              <option>Rectificación</option>
+              <option>Supresión o cancelación</option>
+              <option>Oposición</option>
+              <option>Portabilidad</option>
+              <option>Bloqueo</option>
+              <option>Otro</option>
+            </select>
+          </label>
+          <label class="full">Explique brevemente su solicitud
+            <textarea name="Solicitud" rows="6" required></textarea>
+          </label>
+        </div>
+        <div class="form-privacy-note">
+          Responsable: Adaptaria Legal SpA. Los datos de este formulario serán tratados para recibir, revisar y dar curso a su solicitud conforme al marco legal aplicable. Revise nuestra <a href="politica-tratamiento-datos.html">Política de tratamiento de datos personales</a>.
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" type="submit">Enviar solicitud</button>
+        </div>
+        <p class="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+  <div class="rights-final-back-row">
+    <a class="btn btn-secondary btn-back" href="index.html" onclick="if(history.length > 1){event.preventDefault(); history.back();}">Volver</a>
+  </div>
+</main>
+<footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/adaptaria-logo.png" alt="Adaptaria Legal" />
+        <p>Adaptaria Legal SpA. Protección de datos personales, cumplimiento normativo e implementación regulatoria, con foco en claridad jurídica, orden y aplicación real.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="soluciones.html">Soluciones</a>
+          <a href="test-rapido.html">Test rápido</a>
+          <a href="recursos.html">Recursos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="diagnostico.html">Solicite diagnóstico</a>
+        </div>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <div class="footer-links">
+          <a href="politica-tratamiento-datos.html">Política de tratamiento de datos personales</a>
+          <a href="ejercicio-de-derechos.html">Ejercicio de derechos</a>
+          <a href="aviso-legal.html">Aviso legal</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-current-year></span> Adaptaria Legal. Todos los derechos reservados.</span>
+      <span>Barcelona, España · Santiago, Chile</span>
+    </div>
+  </footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

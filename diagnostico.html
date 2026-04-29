@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diagnóstico inicial | Adaptaria Legal</title>
+  <meta name="description" content="Formulario inicial de diagnóstico para cumplimiento de la nueva ley de protección de datos personales en Chile." />
+  <meta name="theme-color" content="#1E2F4D" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="screen-page diagnostic-page">
+<header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Adaptaria Legal">
+        <img class="brand-logo" src="assets/adaptaria-logo.png" alt="Adaptaria Legal" />
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a><a href="soluciones.html">Soluciones</a><a href="test-rapido.html">Test rápido</a><a href="recursos.html">Recursos</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+        <a href="diagnostico.html" class="btn btn-primary nav-cta">Solicite diagnóstico</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" data-mobile-menu>
+      <nav aria-label="Menú móvil">
+        <a href="index.html">Inicio</a><a href="soluciones.html">Soluciones</a><a href="test-rapido.html">Test rápido</a><a href="recursos.html">Recursos</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a>
+        <a href="diagnostico.html" class="btn btn-primary">Solicite diagnóstico</a>
+      </nav>
+    </div>
+  </header>
+<main class="page-wrap diagnostic-single-page">
+  <section class="section diagnostic-single-section">
+    <div class="container diagnostic-single-grid reveal">
+      <aside class="card-soft diagnostic-single-card">
+        <div class="breadcrumb"><a href="index.html">Inicio</a> / <span>Diagnóstico</span></div>
+        <span class="eyebrow">Diagnóstico</span>
+        <h1>Formulario inicial para revisar la situación de su organización</h1>
+        <p class="lede">Este formulario busca levantar antecedentes básicos para dimensionar preliminarmente el trabajo requerido y elaborar una propuesta ajustada a la realidad de su organización.</p>
+        <p>La información permite orientar la conversación comercial y preparar una revisión inicial más ordenada. No constituye asesoría jurídica ni reemplaza el diagnóstico formal de brechas.</p>
+      </aside>
+      <div class="diagnostic-form-column">
+        <div class="form-submit-success" data-form-success>
+          Gracias. Hemos recibido la información y la revisaremos para orientar el siguiente paso.
+        </div>
+        <form class="card form-container-site" data-embedded-diagnosis action="https://formsubmit.co/adaptarialegal@gmail.com" method="POST" enctype="multipart/form-data">
+          <div class="form-progress">
+            <p class="note-inline" data-form-current>Sección 1 de 5</p>
+            <div class="form-progress-bar"><div class="form-progress-fill" data-form-progress-fill style="width:20%"></div></div>
+          </div>
+
+          <section class="section active" data-section="1">
+            <div class="section-header">
+              <span class="eyebrow">Paso 1 de 5</span>
+              <h2 class="section-title">Información inicial</h2>
+              <p class="section-description">Cumplimiento de la nueva ley de protección de datos personales.</p>
+            </div>
+            <div class="form-group"><label for="companyName">¿Cuál es el nombre de la empresa u organización? <span class="required-marker">*</span></label><input type="text" id="companyName" name="companyName" required /></div>
+            <div class="form-group"><label for="contactName">Nombre de la persona de contacto <span class="required-marker">*</span></label><input type="text" id="contactName" name="contactName" required /></div>
+            <div class="form-group"><label for="email">Correo electrónico <span class="required-marker">*</span></label><input type="email" id="email" name="email" required /></div>
+            <div class="form-group"><label for="phone">Teléfono de contacto</label><input type="tel" id="phone" name="phone" /></div>
+            <div class="form-group"><label for="activities">Actividades de la empresa u organización</label><textarea id="activities" name="activities"></textarea></div>
+            <div class="form-group"><label for="employees">Número aproximado de trabajadores</label><input type="number" id="employees" name="employees" min="0" /></div>
+          </section>
+
+          <section class="section" data-section="2">
+            <div class="section-header"><span class="eyebrow">Paso 2 de 5</span><h2 class="section-title">Gobernanza</h2><p class="section-description">Estructura organizacional y políticas internas.</p></div>
+            <div class="form-group"><label for="organizationalAreas">Describa brevemente las áreas de la organización</label><textarea id="organizationalAreas" name="organizationalAreas"></textarea></div>
+            <div class="form-group">
+              <label for="orgStructureFile">Adjunte una imagen o archivo de la estructura corporativa u organizacional, si la tiene disponible</label>
+              <input type="file" id="orgStructureFile" name="orgStructureFile" accept="image/*,.pdf,.doc,.docx,.ppt,.pptx" />
+              <p class="note-inline">Este campo permite incorporar un organigrama, diagrama societario o estructura interna. En la integración final del sitio, este archivo deberá enviarse a la carpeta correspondiente de Google Drive de Adaptaria Legal.</p>
+            </div>
+            <div class="form-group"><label>¿Cuenta la organización con una persona o estructura interna encargada de tomar decisiones relativas a datos?</label><div class="radio-group"><div class="radio-item"><input type="radio" id="dataPersonSi" name="dataPerson" value="Sí"><label for="dataPersonSi" class="radio-label">Sí</label></div><div class="radio-item"><input type="radio" id="dataPersonNo" name="dataPerson" value="No"><label for="dataPersonNo" class="radio-label">No</label></div></div></div>
+            <div class="form-group"><label>¿Cuenta la organización con alguna de estas políticas internas?</label><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" id="infSecPolicy" name="policies" value="Política de seguridad de la información"><label for="infSecPolicy" class="checkbox-label">Política de seguridad de la información</label></div><div class="checkbox-item"><input type="checkbox" id="cyberPolicy" name="policies" value="Política de ciberseguridad"><label for="cyberPolicy" class="checkbox-label">Política de ciberseguridad</label></div><div class="checkbox-item"><input type="checkbox" id="dataPolicy" name="policies" value="Política de datos personales"><label for="dataPolicy" class="checkbox-label">Política de datos personales</label></div></div></div>
+            <div class="form-group"><label>¿Cuentan sus contratos y formularios con cláusulas relacionadas a datos personales?</label><div class="radio-group"><div class="radio-item"><input type="radio" id="clausesSi" name="dataClausules" value="Sí"><label for="clausesSi" class="radio-label">Sí</label></div><div class="radio-item"><input type="radio" id="clausesNo" name="dataClausules" value="No"><label for="clausesNo" class="radio-label">No</label></div></div></div>
+          </section>
+
+          <section class="section" data-section="3">
+            <div class="section-header"><span class="eyebrow">Paso 3 de 5</span><h2 class="section-title">Tratamiento de datos personales</h2><p class="section-description">Identificar tipos de datos y categorías especiales.</p></div>
+            <div class="subsection"><div class="subsection-title">¿Qué datos personales usan respecto de trabajadores?</div><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="workerData" value="Datos de identificación"><label class="checkbox-label">Datos de identificación</label></div><div class="checkbox-item"><input type="checkbox" name="workerData" value="Características personales"><label class="checkbox-label">Características personales</label></div><div class="checkbox-item"><input type="checkbox" name="workerData" value="Datos académicos"><label class="checkbox-label">Datos académicos</label></div><div class="checkbox-item"><input type="checkbox" name="workerData" value="Datos bancarios"><label class="checkbox-label">Datos bancarios</label></div></div></div>
+            <div class="subsection"><div class="subsection-title">¿Qué datos personales usan respecto de clientes o usuarios?</div><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="clientData" value="Datos de identificación clientes"><label class="checkbox-label">Datos de identificación</label></div><div class="checkbox-item"><input type="checkbox" name="clientData" value="Datos financieros clientes"><label class="checkbox-label">Datos financieros o comerciales</label></div><div class="checkbox-item"><input type="checkbox" name="clientData" value="Datos de comportamiento"><label class="checkbox-label">Datos de comportamiento o uso digital</label></div></div></div>
+            <div class="form-group"><label>¿Usa alguna de estas categorías especiales?</label><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="specialCategories" value="Datos de salud"><label class="checkbox-label">Datos de salud</label></div><div class="checkbox-item"><input type="checkbox" name="specialCategories" value="Datos biométricos"><label class="checkbox-label">Datos biométricos</label></div><div class="checkbox-item"><input type="checkbox" name="specialCategories" value="Datos de menores"><label class="checkbox-label">Datos de menores de edad</label></div><div class="checkbox-item"><input type="checkbox" name="specialCategories" value="Datos financieros"><label class="checkbox-label">Datos financieros, bancarios o comerciales</label></div></div></div>
+            <div class="form-group"><label>¿Cómo se recolectan los datos personales?</label><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="collectionMethods" value="Formularios"><label class="checkbox-label">Formularios</label></div><div class="checkbox-item"><input type="checkbox" name="collectionMethods" value="Contratos"><label class="checkbox-label">Contratos</label></div><div class="checkbox-item"><input type="checkbox" name="collectionMethods" value="Cookies"><label class="checkbox-label">Cookies</label></div><div class="checkbox-item"><input type="checkbox" name="collectionMethods" value="Aplicaciones"><label class="checkbox-label">Aplicaciones o plataformas</label></div></div></div>
+          </section>
+
+          <section class="section" data-section="4">
+            <div class="section-header"><span class="eyebrow">Paso 4 de 5</span><h2 class="section-title">Operación y terceros</h2><p class="section-description">Proveedores digitales, encargos y otras situaciones relevantes.</p></div>
+            <div class="form-group"><label>¿Tiene contratos con proveedores de servicios digitales?</label><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="digitalProviders" value="Hosting"><label class="checkbox-label">Hosting</label></div><div class="checkbox-item"><input type="checkbox" name="digitalProviders" value="Correo electrónico"><label class="checkbox-label">Correo electrónico</label></div><div class="checkbox-item"><input type="checkbox" name="digitalProviders" value="Marketing digital"><label class="checkbox-label">Marketing digital</label></div><div class="checkbox-item"><input type="checkbox" name="digitalProviders" value="CRM"><label class="checkbox-label">CRM o gestión de clientes</label></div></div></div>
+            <div class="form-group"><label>Indique si realiza alguna de las siguientes actividades</label><div class="checkbox-group"><div class="checkbox-item"><input type="checkbox" name="activities2" value="Perfiles"><label class="checkbox-label">Elaboración o análisis de perfiles</label></div><div class="checkbox-item"><input type="checkbox" name="activities2" value="Cesión a terceros"><label class="checkbox-label">Cesión de datos personales a terceros</label></div><div class="checkbox-item"><input type="checkbox" name="activities2" value="Encargo a terceros"><label class="checkbox-label">Encargo de tratamiento a terceros</label></div><div class="checkbox-item"><input type="checkbox" name="activities2" value="Monitoreo"><label class="checkbox-label">Observación o monitoreo de zonas de acceso público</label></div></div></div>
+            <div class="form-group"><label for="comments">Descripción o comentarios adicionales</label><textarea id="comments" name="comments"></textarea></div>
+          </section>
+
+          <section class="section" data-section="5">
+            <div class="section-header"><span class="eyebrow">Paso 5 de 5</span><h2 class="section-title">Aceptación y envío</h2><p class="section-description">Confirmación de tratamiento de datos personales.</p></div>
+            <div class="subsection"><p>Autorizo a <strong>Adaptaria Legal SpA</strong> para tratar los datos personales proporcionados en este formulario exclusivamente con la finalidad de analizar la información entregada, contactarme y elaborar una propuesta de trabajo relacionada con servicios de diagnóstico, asesoría e implementación vinculados a la Ley 21.719 sobre protección de datos personales.</p></div>
+            <div class="form-group"><label>¿Autoriza el tratamiento de los datos personales proporcionados en este formulario? <span class="required-marker">*</span></label><div class="radio-group"><div class="radio-item"><input type="radio" id="authSi" name="authorization" value="Sí" required><label for="authSi" class="radio-label">Sí, autorizo el tratamiento de mis datos personales</label></div><div class="radio-item"><input type="radio" id="authNo" name="authorization" value="No"><label for="authNo" class="radio-label">No, no autorizo el tratamiento de mis datos personales</label></div></div></div>
+            <div class="form-privacy-note">Responsable: Adaptaria Legal SpA. Los datos de este formulario serán tratados para revisar su solicitud, analizar preliminarmente la situación de su organización y, en su caso, preparar una propuesta de servicios. Revise nuestra <a href="politica-tratamiento-datos.html">Política de tratamiento de datos personales</a>.</div>
+          </section>
+
+          <p class="form-required-note"><span class="required-marker">*</span> Los campos marcados con asterisco son obligatorios.</p>
+          <div class="form-actions"><button type="button" class="btn btn-secondary" data-prev>← Anterior</button><button type="button" class="btn btn-secondary" data-next>Siguiente →</button><button type="submit" class="btn btn-primary" data-submit style="display:none">Enviar formulario</button></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/adaptaria-logo.png" alt="Adaptaria Legal" />
+        <p>Adaptaria Legal SpA. Protección de datos personales, cumplimiento normativo e implementación regulatoria, con foco en claridad jurídica, orden y aplicación real.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <div class="footer-links">
+          <a href="index.html">Inicio</a>
+          <a href="soluciones.html">Soluciones</a>
+          <a href="test-rapido.html">Test rápido</a>
+          <a href="recursos.html">Recursos</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="diagnostico.html">Solicite diagnóstico</a>
+        </div>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <div class="footer-links">
+          <a href="politica-tratamiento-datos.html">Política de tratamiento de datos personales</a>
+          <a href="ejercicio-de-derechos.html">Ejercicio de derechos</a>
+          <a href="aviso-legal.html">Aviso legal</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-current-year></span> Adaptaria Legal. Todos los derechos reservados.</span>
+      <span>Barcelona, España · Santiago, Chile</span>
+    </div>
+  </footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

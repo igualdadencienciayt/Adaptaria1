@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Ilustración sobria de estudio jurídico">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0%" stop-color="#edf2f8"/>
+      <stop offset="100%" stop-color="#dfe8f4"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#f8fbff" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#d8e2ef" stop-opacity="0.72"/>
+    </linearGradient>
+    <filter id="blur" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect x="970" y="90" width="430" height="540" rx="18" fill="url(#glass)" stroke="#c7d4e5"/>
+  <g stroke="#adc0d8" stroke-width="8">
+    <line x1="1110" y1="90" x2="1110" y2="630"/>
+    <line x1="1250" y1="90" x2="1250" y2="630"/>
+    <line x1="970" y1="270" x2="1400" y2="270"/>
+    <line x1="970" y1="450" x2="1400" y2="450"/>
+  </g>
+  <g opacity="0.22" filter="url(#blur)">
+    <rect x="1090" y="170" width="160" height="200" fill="#b9cadf"/>
+    <rect x="1240" y="210" width="90" height="150" fill="#a7bdd7"/>
+  </g>
+  <rect x="180" y="290" width="430" height="360" rx="18" fill="#f8fbff" stroke="#d6e0ec"/>
+  <g stroke="#9bb0ca" stroke-width="6">
+    <line x1="250" y1="360" x2="540" y2="360"/>
+    <line x1="250" y1="420" x2="540" y2="420"/>
+    <line x1="250" y1="480" x2="540" y2="480"/>
+    <line x1="250" y1="540" x2="540" y2="540"/>
+    <line x1="250" y1="600" x2="540" y2="600"/>
+  </g>
+  <g fill="#dde7f2">
+    <rect x="220" y="330" width="42" height="290" rx="8"/>
+    <rect x="275" y="330" width="32" height="290" rx="8"/>
+    <rect x="318" y="330" width="26" height="290" rx="8"/>
+    <rect x="356" y="330" width="34" height="290" rx="8"/>
+    <rect x="400" y="330" width="26" height="290" rx="8"/>
+    <rect x="440" y="330" width="38" height="290" rx="8"/>
+  </g>
+  <g>
+    <rect x="560" y="610" width="600" height="42" rx="10" fill="#c7d6e8"/>
+    <path d="M620 610h470c20 0 36 16 36 36v104H584V646c0-20 16-36 36-36Z" fill="#f9fbfd" stroke="#d6e0ec" stroke-width="4"/>
+    <rect x="720" y="560" width="210" height="42" rx="10" fill="#a9bdd7"/>
+    <rect x="810" y="462" width="34" height="100" rx="10" fill="#c4d3e6"/>
+    <ellipse cx="826" cy="452" rx="92" ry="18" fill="#e6eef7"/>
+  </g>
+  <g>
+    <rect x="1230" y="680" width="180" height="170" rx="18" fill="#edf3f9" stroke="#d1ddea"/>
+    <line x1="1260" y1="720" x2="1380" y2="720" stroke="#9eb3cb" stroke-width="8"/>
+    <line x1="1260" y1="770" x2="1380" y2="770" stroke="#9eb3cb" stroke-width="8"/>
+    <line x1="1260" y1="820" x2="1380" y2="820" stroke="#9eb3cb" stroke-width="8"/>
+  </g>
+  <rect x="0" y="860" width="1600" height="140" fill="#e8eef6"/>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">Criterio jurídico responsable y tecnología de apoyo</title>
+  <desc id="desc">Ilustración vectorial con una balanza jurídica conectada a nodos de tecnología, documento validado y responsabilidad profesional.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F3F5F8"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#1E2F4D" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect x="44" y="42" width="632" height="436" rx="38" fill="url(#panel)" stroke="#D8DFEA" stroke-width="2"/>
+  <circle cx="604" cy="116" r="46" fill="#F7E7BF" opacity="0.52"/>
+  <circle cx="130" cy="402" r="58" fill="#E9EEF6" opacity="0.9"/>
+  <path d="M122 252 C210 144, 382 130, 540 222" fill="none" stroke="#D8DFEA" stroke-width="2.2" stroke-dasharray="7 10"/>
+  <path d="M176 348 C282 420, 438 412, 548 318" fill="none" stroke="#D8DFEA" stroke-width="2.2" stroke-dasharray="7 10"/>
+
+  <!-- central juridical balance -->
+  <g filter="url(#shadow)">
+    <circle cx="360" cy="260" r="92" fill="#FFFFFF" stroke="#D8DFEA" stroke-width="2"/>
+    <path d="M360 180 V334" stroke="#1E2F4D" stroke-width="9" stroke-linecap="round"/>
+    <path d="M312 334 H408" stroke="#1E2F4D" stroke-width="9" stroke-linecap="round"/>
+    <path d="M292 220 H428" stroke="#1E2F4D" stroke-width="8" stroke-linecap="round"/>
+    <path d="M318 220 L286 278 H350 Z" fill="none" stroke="#355E95" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M402 220 L370 278 H434 Z" fill="none" stroke="#355E95" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M276 278 H360" stroke="#C7A662" stroke-width="5" stroke-linecap="round"/>
+    <path d="M360 278 H444" stroke="#C7A662" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="360" cy="220" r="10" fill="#C7A662"/>
+  </g>
+
+  <!-- technology support node -->
+  <g transform="translate(112 120)">
+    <rect x="0" y="0" width="150" height="116" rx="24" fill="#FFFFFF" stroke="#D8DFEA" stroke-width="2"/>
+    <circle cx="45" cy="58" r="19" fill="#E9EEF6" stroke="#355E95" stroke-width="4"/>
+    <circle cx="100" cy="35" r="10" fill="#F7E7BF" stroke="#C7A662" stroke-width="3"/>
+    <circle cx="105" cy="80" r="13" fill="#FFFFFF" stroke="#355E95" stroke-width="4"/>
+    <path d="M62 53 L91 40 M63 63 L91 76" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round"/>
+    <path d="M28 94 H122" stroke="#D8DFEA" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- validated document node -->
+  <g transform="translate(476 112)">
+    <rect x="0" y="0" width="142" height="130" rx="24" fill="#FFFFFF" stroke="#D8DFEA" stroke-width="2"/>
+    <path d="M40 32 H100 M40 56 H104 M40 80 H82" stroke="#1E2F4D" stroke-width="5" stroke-linecap="round" opacity="0.82"/>
+    <circle cx="102" cy="91" r="25" fill="#F7E7BF" stroke="#C7A662" stroke-width="3"/>
+    <path d="M90 91 L99 100 L116 78" fill="none" stroke="#1E2F4D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- responsibility/professional shield node -->
+  <g transform="translate(474 320)">
+    <rect x="0" y="0" width="146" height="112" rx="24" fill="#FFFFFF" stroke="#D8DFEA" stroke-width="2"/>
+    <path d="M74 24 C93 33 105 35 114 35 V64 C114 86 93 96 74 101 C55 96 34 86 34 64 V35 C43 35 55 33 74 24Z" fill="#E9EEF6" stroke="#355E95" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M58 65 L69 76 L92 51" fill="none" stroke="#C7A662" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- traceability/order node -->
+  <g transform="translate(112 312)">
+    <rect x="0" y="0" width="150" height="116" rx="24" fill="#FFFFFF" stroke="#D8DFEA" stroke-width="2"/>
+    <path d="M40 34 H110 M40 58 H110 M40 82 H110" stroke="#D8DFEA" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="40" cy="34" r="8" fill="#C7A662"/>
+    <circle cx="75" cy="58" r="8" fill="#355E95"/>
+    <circle cx="110" cy="82" r="8" fill="#1E2F4D"/>
+    <path d="M40 34 L75 58 L110 82" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- connection lines to central decision -->
+  <path d="M262 178 L294 207" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round" opacity="0.68"/>
+  <path d="M476 178 L426 210" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round" opacity="0.68"/>
+  <path d="M262 370 L298 317" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round" opacity="0.68"/>
+  <path d="M474 370 L421 318" fill="none" stroke="#355E95" stroke-width="3" stroke-linecap="round" opacity="0.68"/>
+</svg>

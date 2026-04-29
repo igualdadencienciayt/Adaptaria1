@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Diagnóstico de brechas"><rect x="8" y="8" width="184" height="184" rx="28" fill="#F2F5FA" stroke="#D8DFEA" stroke-width="3"/><rect x="58" y="38" width="76" height="110" rx="12" fill="#fff" stroke="#355E95" stroke-width="4"/>
+        <line x1="72" y1="76" x2="120" y2="76" stroke="#355E95" stroke-width="4" stroke-linecap="round"/>
+        <line x1="72" y1="96" x2="120" y2="96" stroke="#355E95" stroke-width="4" stroke-linecap="round"/>
+        <line x1="72" y1="116" x2="110" y2="116" stroke="#355E95" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="130" cy="142" r="16" fill="none" stroke="#1E2F4D" stroke-width="5"/>
+        <line x1="142" y1="154" x2="158" y2="170" stroke="#1E2F4D" stroke-width="5" stroke-linecap="round"/></svg>
